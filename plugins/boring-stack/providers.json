@@ -68,8 +68,8 @@
       "repo": "emilkowalski/skills",
       "path": "skills",
       "ref": "main",
-      "adopted": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-      "adopted_on": "2026-11-16",
+      "adopted": "3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad",
+      "adopted_on": "2026-11-30",
       "license": "MIT",
       "fetch": "Claude Code plugin (git-subdir of skills/, only the selected folders); Codex: symlinked",
       "plugin": {

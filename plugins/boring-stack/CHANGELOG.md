@@ -18,3 +18,5 @@ Provider adoptions are appended here by `boring-stack update --apply`: date, pro
 - 2026-11-15 emil-design: f7ce8c02d6e3 -> 0f2e23b32bb1; added 0, removed 0, changed 11; animate/RECIPES.md: +3/-3 lines; animate/SKILL.md: +7/-6 lines; break-ui/CATALOG.md: +5/-5 lines; break-ui/SKILL.md: +7/-6 lines; emil-design-eng/SKILL.md: +26/-24 lines, description changed; improve-animations/AUDIT.md: +7/-6 lines; improve-animations/PLAN-TEMPLATE.md: +0/-1 lines; improve-animations/SKILL.md: +12/-10 lines; mobile-native/SKILL.md: +4/-3 lines; review-animations/SKILL.md: +9/-13 lines, dropped headings: Guidelines; review-animations/STANDARDS.md: +8/-7 lines
 
 - 2026-11-16 emil-design: 0f2e23b32bb1 -> 64eb3deb9a5f; added 0, removed 0, changed 0
+
+- 2026-11-30 emil-design: 64eb3deb9a5f -> 3fea8f7b56de; added 0, removed 0, changed 0
