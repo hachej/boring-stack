@@ -20,3 +20,5 @@ Provider adoptions are appended here by `boring-stack update --apply`: date, pro
 - 2026-11-16 emil-design: 0f2e23b32bb1 -> 64eb3deb9a5f; added 0, removed 0, changed 0
 
 - 2026-11-30 emil-design: 64eb3deb9a5f -> 3fea8f7b56de; added 0, removed 0, changed 0
+
+- 2026-12-03 emil-design: 3fea8f7b56de -> f2a50de0df80; added 0, removed 0, changed 0
