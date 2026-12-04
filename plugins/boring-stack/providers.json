@@ -96,8 +96,8 @@
       "repo": "shadcn-ui/ui",
       "path": "skills/shadcn",
       "ref": "main",
-      "adopted": "4233ed1caded8c38f4bc14b14afe1f93ebcaf966",
-      "adopted_on": "2026-11-12",
+      "adopted": "05e734641b76aec67a1bed32b0ef9fee28a02047",
+      "adopted_on": "2026-12-04",
       "license": "MIT",
       "fetch": "Claude Code plugin (git-subdir; one skill at the root); Codex: symlinked",
       "plugin": {
