@@ -58,12 +58,12 @@
     },
     {
       "name": "shadcn",
-      "description": "shadcn-ui/ui/skills/shadcn at 05e734641b76 (adopted 2026-12-04), by reference",
+      "description": "shadcn-ui/ui/skills/shadcn at 1ce6afd32388 (adopted 2026-12-08), by reference",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/shadcn-ui/ui.git",
         "path": "skills/shadcn",
-        "sha": "05e734641b76aec67a1bed32b0ef9fee28a02047"
+        "sha": "1ce6afd323885eb1844bf4812f1555ca9dba01fc"
       },
       "license": "MIT"
     },
