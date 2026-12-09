@@ -26,3 +26,5 @@ Provider adoptions are appended here by `boring-stack update --apply`: date, pro
 - 2026-12-04 shadcn: 4233ed1caded -> 05e734641b76; added 1, removed 0, changed 6; SKILL.md: +13/-10 lines, description changed; cli.md: +4/-3 lines; design-system.md: +13/-8 lines; rules/base-vs-radix.md: +1/-1 lines; rules/composition.md: +2/-0 lines
 
 - 2026-12-08 shadcn: 05e734641b76 -> 1ce6afd32388; added 0, removed 0, changed 2; design-system.md: +1/-1 lines; rules/ui-sdk.md: +1/-1 lines
+
+- 2026-12-09 emil-design: f2a50de0df80 -> fba220cc17cf; added 0, removed 0, changed 0
