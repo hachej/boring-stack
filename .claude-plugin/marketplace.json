@@ -39,12 +39,12 @@
     },
     {
       "name": "emil-design",
-      "description": "emilkowalski/skills/skills at 5feb47473c2b (adopted 2026-12-10), by reference",
+      "description": "emilkowalski/skills/skills at 5eb02f79fdda (adopted 2026-12-12), by reference",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/emilkowalski/skills.git",
         "path": "skills",
-        "sha": "5feb47473c2b4f0b160c7d82f5361e0669e6864f"
+        "sha": "5eb02f79fddaeb6599f0a7c793048022ea60c636"
       },
       "skills": [
         "./emil-design-eng",
